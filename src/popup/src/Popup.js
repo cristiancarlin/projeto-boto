@@ -632,6 +632,9 @@ function Popup() {
                   <Icon icon="undo" /> Restaurar configurações
                 </Button>
               </Tooltip>
+              <p className="extension-credit">
+                Desenvolvido por (Souza e Bagatini, 2020), atualizado em 2026
+              </p>
               {isVoiceControlActive && (
                 <div className="voice-instructions">
                   <scan className="voice-instructions-tip">
