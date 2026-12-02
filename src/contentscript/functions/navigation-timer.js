@@ -1,13 +1,6 @@
 /**
  * Cronômetro de navegação (hh:mm:ss).
- *
- * Ajustes extra:
- * 1) O popup fecha ao clicar na página — o relógio também aparece no site.
- * 2) Só no frame principal (iframes de anúncio não devem ter outro relógio).
- * 3) Início gravado no chrome.storage — recarregar a aba não zera o tempo.
- * 4) Sem auto-hide: pointer-events none — o relógio não come cliques.
- * 5) Com auto-hide: colapsa em círculo e expande ao passar o mouse.
- */
+*/
 
 const TIMER_ID = 'boto-navigation-timer';
 const STORAGE_KEY = 'navigationTimerStartedAt';

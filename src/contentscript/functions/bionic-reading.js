@@ -1,14 +1,5 @@
 /**
  * Bionic Reading: primeira letra de cada palavra em negrito.
- *
- * Ajustes extra (textos que “não mudavam”):
- * 7–12) feed atrasado, SPA, Shadow DOM, fonte variável, CSS !important,
- *     contenteditable.
- * 13) Reapply agressivo (intervalo/scroll) + reagir a remoção dos spans
- *     gerava loop com React: a página “ficava carregando” como F5.
- *     Agora: cooldown entre applies, não reaplica só porque o site
- *     removeu nossos spans, retries curtos no início e observer
- *     desligado só durante o apply.
  */
 
 const WORD_CLASS = 'boto-bionic-word';

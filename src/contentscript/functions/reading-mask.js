@@ -1,3 +1,7 @@
+/**
+ * Máscara de leitura, destaca onde esta sendo lido.
+*/
+
 const MASK_ID = 'boto-reading-mask';
 const MESSAGE_TYPE = 'boto-reading-mask-move';
 const BAND_HEIGHT = 96;

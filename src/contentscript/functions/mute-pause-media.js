@@ -1,14 +1,6 @@
 /**
- * Silencia e pausa mídias (video/audio) do documento atual.
- *
- * Ajustes de implementação:
- * 1) MutationObserver — mídias criadas depois do clique na opção.
- * 2) Listener em `play` — site tenta tocar de novo.
- * 3) Restauração do estado anterior ao desligar.
- * 4) all_frames — cada iframe trata a própria mídia.
- * 5) Evitar loop play→pause→play (página “piscando”) — não reprocessar
- *    mídia já silenciada e só chamar pause() se ainda estiver tocando.
- */
+ * Silencia e pausa mídias automaticas no documento atual.
+*/
 
 const MEDIA_STATE = new WeakMap();
 const silencingNow = new WeakSet();
