@@ -5,8 +5,8 @@ Um adaptador de interfaces web, melhorando a usabilidade de páginas à partir d
 Para quem não vai compilar o projeto, use a pasta pronta disponibilizada no Google Drive:
 
 1. Acesse a pasta do Drive: [Boto — instalação e tutorial](https://drive.google.com/drive/folders/1ZdRIvHFXoY4RY7XhrxT-mT9TAJGaqriu?usp=drive_link)
-2. Baixe o arquivo da extensão (por exemplo `Boto-extensao.zip`) e, se houver, o tutorial de execução/instalação que está na mesma pasta.
-3. Extraia o `.zip` em uma pasta no computador (ex.: `Boto-extensao`).
+2. Baixe o arquivo da extensão (`boto-extensao.zip`) e o tutorial de execução que está na mesma pasta.
+3. Extraia o `.zip` em uma pasta no computador (ex.: `Área de Trabalho` ou `Downloads`).
 4. No Google Chrome, abra `chrome://extensions/`.
 5. Ative o **Modo do desenvolvedor** (*Developer mode*), no canto superior direito.
 6. Clique em **Carregar sem compactação** (*Load unpacked*)
